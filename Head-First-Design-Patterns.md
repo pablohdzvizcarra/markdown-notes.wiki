@@ -1,0 +1,1 @@
+Notes for the head first design patterns book
